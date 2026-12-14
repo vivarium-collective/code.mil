@@ -1,9 +1,9 @@
 {
   "name": "viva-api",
-  "version": "v0.9.175",
+  "version": "v0.9.195",
   "organization": "University of Connecticut Health",
   "repositoryURL": "https://github.com/vivarium-collective/viva-api",
-  "description": "Vivarium simulation backend",
+  "description": "Vivarium service interfaces and APIs",
   "permission": {
     "licenses": [
       {
@@ -34,7 +34,7 @@
   },
   "date": {
     "created": "2025-05-09",
-    "lastModified": "2026-10-07",
-    "metadataLastUpdated": "2026-08-03"
+    "lastModified": "2026-12-12",
+    "metadataLastUpdated": "2026-12-14"
   }
 }

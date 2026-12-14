@@ -1,0 +1,41 @@
+{
+  "name": "sms-ecoli",
+  "version": "13.0.0",
+  "organization": "Covert Lab, Stanford University",
+  "repositoryURL": "https://github.com/CovertLabEcoli/sms-ecoli",
+  "description": "SMS-specific E. coli simulation implementation and extensions",
+  "permission": {
+    "licenses": [
+      {
+        "name": "Apache Software License 2.0",
+        "URL": "https://www.apache.org/licenses/LICENSE-2.0.html"
+      }
+    ],
+    "usageType": "openSource"
+  },
+  "laborHours": 0,
+  "status": "Production",
+  "vcs": "git",
+  "languages": [
+    "Python",
+    "HTML",
+    "Shell",
+    "TeX",
+    "Dockerfile"
+  ],
+  "tags": [
+    "Vivarium",
+    "Open Source",
+    "Python"
+  ],
+  "contact": {
+    "name": "Markus Covert",
+    "email": "mcovert@stanford.edu",
+    "URL": "https://www.covert.stanford.edu/"
+  },
+  "date": {
+    "created": "2026-06-04",
+    "lastModified": "2026-12-14",
+    "metadataLastUpdated": "2026-12-14"
+  }
+}

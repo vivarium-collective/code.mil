@@ -1,0 +1,37 @@
+{
+  "name": "viva-ptools",
+  "version": "0.1.0",
+  "organization": "University of Connecticut Health",
+  "repositoryURL": "https://github.com/vivarium-collective/viva-ptools",
+  "description": "Adds EcoCyc's Pathway Tools to Vivarium",
+  "permission": {
+    "licenses": [
+      {
+        "name": "Apache Software License 2.0",
+        "URL": "https://www.apache.org/licenses/LICENSE-2.0.html"
+      }
+    ],
+    "usageType": "openSource"
+  },
+  "laborHours": 0,
+  "status": "Production",
+  "vcs": "git",
+  "languages": [
+    "Python"
+  ],
+  "tags": [
+    "Vivarium",
+    "Open Source",
+    "Python"
+  ],
+  "contact": {
+    "name": "Eran Agmon",
+    "email": "agmon@uchc.edu",
+    "URL": "https://vivarium-collective.github.io"
+  },
+  "date": {
+    "created": "2026-07-11",
+    "lastModified": "2026-12-08",
+    "metadataLastUpdated": "2026-12-14"
+  }
+}
